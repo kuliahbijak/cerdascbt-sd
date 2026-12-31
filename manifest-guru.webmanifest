@@ -1,0 +1,8 @@
+{
+  "id": "./guru.html", "name": "CerdasCBT Panel Guru", "short_name": "CBT Guru", "description": "Panel guru, admin, dan kepala sekolah CerdasCBT SD", "lang": "id",
+  "start_url": "./guru.html", "scope": "./", "display": "standalone", "orientation": "any", "background_color": "#FDF4E3", "theme_color": "#1E5FD8",
+  "icons": [
+    { "src": "./assets/ikon-guru-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "./assets/ikon-guru-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" }
+  ]
+}

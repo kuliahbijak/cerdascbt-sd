@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#1E5FD8">
+  <meta name="description" content="Aplikasi ujian online ramah anak untuk SD dan MI">
+  <meta name="google" content="notranslate">
+  <title>CerdasCBT SD</title>
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="assets/ikon-192.png">
+  <link rel="apple-touch-icon" href="assets/ikon-180.png">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="CerdasCBT">
+  <link rel="preload" href="fonts/fredoka.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="fonts/nunito.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/app.css?v=1.0.0">
+  <link rel="stylesheet" href="css/siswa.css?v=1.0.0">
+</head>
+<body class="siswa titik-latar">
+  <div id="layar-awal" class="layar-awal"><div class="pemuat"><div class="logo-kotak"><svg class="ik" viewBox="0 -960 960 960"><path d="M479-116 189-275v-240L39-598l440-240 442 240v319h-74v-278l-78 43v239L479-116Zm0-315 287-167-287-155-289 155 289 167Zm0 232 216-119v-157L479-354 263-472v154l216 119Z"/></svg></div><div class="teks-muat">CerdasCBT SD<span>Sebentar ya…</span></div></div></div>
+  <main id="app" class="app-siswa"></main>
+  <div class="progres-atas" id="progres" aria-hidden="true"></div>
+  <div class="toast-wadah" id="toast" aria-live="polite"></div>
+  <noscript><p style="padding:24px">Aplikasi ini membutuhkan JavaScript.</p></noscript>
+  <script>window.VERSI = "1.0.0";</script>
+  <script src="js/config.js?v=1.0.0" defer></script>
+  <script src="js/ikon.js?v=1.0.0" defer></script>
+  <script src="js/responsif.js?v=1.0.0" defer></script>
+  <script src="js/inti.js?v=1.0.0" defer></script>
+  <script src="js/ujian.js?v=1.0.0" defer></script>
+  <script src="js/siswa.js?v=1.0.0" defer></script>
+</body>
+</html>
